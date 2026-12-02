@@ -15,6 +15,7 @@ Version avec Brody, Duke et Raven, logo ANARCHY KNUCKLES d’origine, signature 
 - [Face avant](apercus/face-avant.jpg) — 600 × 800 px.
 - [Dos](apercus/dos.jpg) — 600 × 800 px.
 - [Tranche](apercus/tranche.jpg) — 120 × 819 px.
+- [Couverture itch.io](apercus/couverture-itch-630x500.png) — 630 × 500 px (jaquette complète entière, fond flouté).
 
 ## Logos — PNG transparents
 
